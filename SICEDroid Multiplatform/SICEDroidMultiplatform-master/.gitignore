@@ -1,0 +1,14 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+shared/build/
+androidApp/build/
+desktopApp/build/
+webApp/build/
+local.properties
+*.jks
+*.msi
+*.apk
+bin/
+out/
